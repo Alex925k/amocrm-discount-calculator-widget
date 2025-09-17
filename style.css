@@ -1,0 +1,25 @@
+#discount-widget{
+    padding: 12px;
+    background: #fff;
+    border: 1px solid #e6e8eb;
+    border-radius: 8px;
+}
+#discount-widget h4 {
+    margin: 0 0 8px;
+    font-size: 14px;
+}
+#discount-widget .row {
+    display: flex;
+    gap: 8px;
+    margin: 8px 0;
+}
+#discount-widget input {
+    flex: 1;
+    padding: 6px 8px;
+    border: 1px solid #dcdfe3;
+    border-radius: 6px;
+}
+#discount-widget .result {
+    font-weight: 600;
+    margin-top: 8px;
+}

@@ -1,0 +1,17 @@
+{
+    "widget": {
+        "name": "Discount Calculator",
+        "short_decribtion": "Quick discount calculation in the lead card",
+        "version": "1.0.0",
+        "interface_version": 2,
+        "init_once": false,
+        "location": ["lcard"],
+        "support": {
+            "email": "support@example.com"
+        }
+    },
+    "files": {
+        "js": ["widget.js"],
+        "css": ["style.css"]
+    }
+}
